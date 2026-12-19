@@ -571,7 +571,7 @@ export const fxAt = () => [];
 // ---------- Real Recorded Sound Effects (EVENTS) ----------
 export const EVENTS = [
   { f: 500,  sound: 'clock_tick', kind: 'bed', end: 960, gain: 0.45, what: 'orasan habang naghihintay sa hapag-kainan' },
-  { f: 2400, sound: 'wind', kind: 'bed', end: 3280, gain: 0.30, what: 'tahimik na hangin sa dapithapon' },
+  { f: 2400, sound: 'wind', kind: 'bed', end: 3280, gain: 0.07, what: 'tahimik na hangin sa dapithapon' },
   { f: 3281, sound: 'rain', kind: 'bed', end: 4475, gain: 0.55, what: 'maulang gabi ng tahimik na paalam' },
   { f: 3880, sound: 'door_wood_creaks', gain: 0.70, what: 'marahang pagbukas ng pinto' },
   ...stepFrames(WALK_GOODBYE).map((f, i) => ({ f, sound: 'footsteps', nth: i, dur: 0.28, gain: 0.50, what: 'tahimik na lakad ni Mara palayo' })),
@@ -580,5 +580,5 @@ export const EVENTS = [
   { f: 5800, sound: 'chirping_birds', kind: 'bed', end: 6375, gain: 0.42, what: 'maliwanag na umaga sa road trip at kusina' },
   { f: 6376, sound: 'crickets', kind: 'bed', end: 7545, gain: 0.32, what: 'katahimikan sa madilim na kuwarto' },
   { f: 7552, sound: 'mouse_click', gain: 0.50, what: 'pagpatay ng screen ng cellphone' },
-  { f: 7555, sound: 'wind', kind: 'bed', end: 8138, gain: 0.28, what: 'payapang hangin ng gabi sa pagtatapos' },
+  { f: 7555, sound: 'wind', kind: 'bed', end: 8138, gain: 0.06, what: 'payapang hangin ng gabi sa pagtatapos' },
 ];
